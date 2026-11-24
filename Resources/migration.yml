@@ -1229,3 +1229,5 @@ ClothingNeckCloakPan: null
 ClothingNeckCloakTrans: null
 ClothingBackpackDebug3: null
 
+# 2026-11-19
+ShardCrystalRandom: CrystalShardSpawner
